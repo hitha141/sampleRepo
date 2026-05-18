@@ -70,6 +70,7 @@ test('E2ETest', async ({ browser }) => {
     
     await checkOutOverviewPageObj.finishCheckout();
     
+     await page.pause();
   
 }); 
 
